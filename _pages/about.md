@@ -291,8 +291,8 @@ Zhihai Zhang, **Boyang Wan**, Suwan Zhu, Fan Yang*
 #  💰 Funding
 2026, National Natural Science Foundation of China (No. 62641121), Principal Investigator
 
-2025, Youth Top Talent Project (2025QNBJRC004): Data Quality Evaluation and Consistency Generation Methods for Multimodal Generated Data in Industrial Anomaly Detection, Principal Investigator
+2025, Youth Top Talent Project (2025QNBJRC004), Principal Investigator
 
-2024, Jiangxi Provincial Natural Science Foundation Youth Fund (20242BAB20067): Cross-media Representation Methods for Industrial Data Supported by AIGC Large Models, Principal Investigator
+2024, Jiangxi Provincial Natural Science Foundation Youth Fund (20242BAB20067), Principal Investigator
 
-2023, Doctoral Start-up Fund, Jiangxi Science and Technology Normal University (2023BSQD06): Zero-shot Automatic Image Captioning Modeling Supported by Generative Large Models, Principal Investigator
+2023, Doctoral Start-up Fund, Jiangxi Science and Technology Normal University (2023BSQD06), Principal Investigator
