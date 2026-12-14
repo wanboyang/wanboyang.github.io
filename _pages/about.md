@@ -291,8 +291,8 @@ Zhihai Zhang, **Boyang Wan**, Suwan Zhu, Fan Yang*
 #  💰 Funding
 2026, National Natural Science Foundation of China (No. 62641121), Principal Investigator
 
-2023, Doctoral Start-up Fund, 150,000 RMB
+2025, Jiangxi Science and Technology Normal University Top Talent Project, Principal Investigator
 
-2024, Jiangxi Provincial Natural Science Foundation Youth Fund, 100,000 RMB
+2024, Jiangxi Provincial Natural Science Foundation Youth Fund, Principal Investigator
 
-2025, Jiangxi Science and  Technology Normal University Top Talent Project, 100,000 RMB
+2023, Doctoral Start-up Fund, Jiangxi Science and Technology Normal University, Principal Investigator
