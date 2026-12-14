@@ -4,6 +4,7 @@ title: "万博洋 | AI4SCIENCE"
 excerpt: ""
 author_profile: true
 lang: zh
+sidebar_description: "江西科技师范大学｜AI for Science、工业多模态人工智能、医学与生物信息图像分析"
 redirect_from: 
   - /zh/about/
   - /zh/about.html

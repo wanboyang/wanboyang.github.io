@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Boyang Wan (万博洋)"
-description              : "AI4SCIENCE, Cross Media AI, Visual Captioning, Anomaly Detection. "
+description              : "AI for Science, Industrial Multimodal AI, Medical and Bioinformatics Image Analysis."
 repository               : "wanboyang/wanboyang.github.io"
 url                      : "https://wanboyang.github.io"
 baseurl                  : ""
