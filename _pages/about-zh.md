@@ -20,12 +20,12 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 <span style="color: red; font-weight: bold;">2026级研究生招生：</span>名额已满，感谢关注！  
 
-我已具备硕士研究生导师资格，目前正在指导硕士研究生。 我在江西科技师范大学生物信息感知与多模态智能研究团队工作。
-我在江西科技师范大学人工智能与生物信息认知（AIBC）研究组工作。 我于2012年获得江西科技师范大学理工学院电子信息工程专业学士学位，2018年获得江西科技师范大学通信与电子学院信号与信息处理专业硕士学位（导师：殷志坚教授，联合导师：袁非牛教授），2022年获得江西财经大学博士学位（导师：方玉明教授）。
+我已具备硕士研究生导师资格，目前正在指导硕士研究生。 我在江西科技师范大学<a href="https://xxgc.jxstnu.edu.cn/info/1013/27651.htm">生物信息感知与多模态智能研究团队</a>工作。
+我在江西科技师范大学人工智能与生物信息认知（AIBC）研究组工作。 我于2012年获得江西科技师范大学理工学院电子信息工程专业学士学位，2018年获得江西科技师范大学通信与电子学院信号与信息处理专业硕士学位（导师：殷志坚教授，联合导师：[袁非牛教授](http://staff.ustc.edu.cn/~yfn/)），2022年获得江西财经大学博士学位（导师：[方玉明教授](https://scholar.google.com/citations?user=_Tu-eHkAAAAJ&hl=zh-CN&oi=ao)）。
 
 
 
-我的研究方向包括 AI for Science、工业多模态人工智能、医学与生物信息图像分析。正在主持国家自然科学基金、江西省自然科学基金等多个项目，在国际 AI 会议和期刊上发表论文10余篇，Google Scholar 总引用<a href='https://scholar.google.com/citations?user=xXDl1kgAAAAJ&hl'><strong><span id='total_cit'>1079</span></strong></a> (<a href='https://scholar.google.com/citations?user=xXDl1kgAAAAJ&hl'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>)。
+我的研究方向包括 AI for Science、工业多模态人工智能、医学与生物信息图像分析。正在主持国家自然科学基金、江西省自然科学基金等多个项目，在国际 AI 会议和期刊上发表论文10余篇，Google Scholar 总引用<a href='https://scholar.google.com/citations?user=xXDl1kgAAAAJ&hl'><strong><span id='total_cit'>1000+</span></strong></a> (<a href='https://scholar.google.com/citations?user=xXDl1kgAAAAJ&hl'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>)。
 
 <span class='anchor' id='students'></span>
 # 👨‍🎓 指导学生
